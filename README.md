@@ -1,0 +1,3 @@
+# codexpractice
+
+MVP NewsBot project.
